@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import '../../constants/color_property.dart';
 import 'controller/login_controller.dart';
+import 'login_customtextfield.dart';
 
 class LoginScreen extends StatefulWidget {
 
@@ -41,26 +42,29 @@ class _LoginScreenState extends State<LoginScreen> {
 
                 SizedBox(height: 15,),
 
-                TextField(
-                  controller: loginController.userNameController,
-                  decoration: InputDecoration(
-                    hintText: "Enter Your User Name",
-                    border: OutlineInputBorder(
-                      borderRadius: BorderRadius.circular(15),
-                    )
-                  ),
-                ),
+                // TextField(
+                //   controller: loginController.userNameController,
+                //   decoration: InputDecoration(
+                //     hintText: "Enter Your User Name",
+                //     border: OutlineInputBorder(
+                //       borderRadius: BorderRadius.circular(15),
+                //     )
+                //   ),
+                // ),
+                CustomTextField(controller: loginController.userNameController , hintText: "Enter Your User Name",),
 
                 SizedBox(height: 15,),
 
-                TextField(
-                  controller: loginController.passwordController,
-                  decoration: InputDecoration(
-                    hintText: "Enter Your Password",
-                    border: OutlineInputBorder(
-                      borderRadius: BorderRadius.circular(15),
-                    )
-                ),),
+                // TextField(
+                //   controller: loginController.passwordController,
+                //   decoration: InputDecoration(
+                //     hintText: "Enter Your Password",
+                //     border: OutlineInputBorder(
+                //       borderRadius: BorderRadius.circular(15),
+                //     )
+                // ),
+                // ),
+                CustomTextField(controller: loginController.passwordController, hintText: "Enter Your Password",),
 
                 SizedBox(height: 15,),
 
